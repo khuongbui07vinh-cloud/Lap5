@@ -1,0 +1,4 @@
+3
+A NguyenVanA 10 50000
+B TranVanB 5 100000 3
+C LeVanC 20 20000
